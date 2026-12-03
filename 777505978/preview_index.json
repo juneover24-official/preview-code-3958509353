@@ -1,7 +1,7 @@
 {
   "qq_number": "3958509353",
   "group_number": "777505978",
-  "updated_at": "2026-11-28T12:10:30+00:00",
+  "updated_at": "2026-12-03T11:04:51+00:00",
   "skins": [
     {
       "name": "菠萝包の奔腾小马",
@@ -356,6 +356,13 @@
       "thumb": "菠萝包の圣诞月_iOS27.bdi_py_26_light_thumb.png",
       "full": "菠萝包の圣诞月_iOS27.bdi_py_26_light_thumb.png",
       "file_id": "422fa96b6200293468c4fd3900b60d52"
+    },
+    {
+      "name": "菠萝包の海盐芝士",
+      "file": "菠萝包の海盐芝士.bdi",
+      "thumb": "菠萝包の海盐芝士.bdi_py_26_light_thumb.png",
+      "full": "菠萝包の海盐芝士.bdi_py_26_light_thumb.png",
+      "file_id": "5b1a4b83ac40d0fa7be33f6f887a0456"
     }
   ]
 }
