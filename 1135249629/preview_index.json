@@ -1,7 +1,7 @@
 {
   "qq_number": "3958509353",
   "group_number": "1135249629",
-  "updated_at": "2026-12-03T15:32:09+00:00",
+  "updated_at": "2026-12-03T15:41:58+00:00",
   "skins": [
     {
       "name": "菠萝包の写写画画",
@@ -46,6 +46,13 @@
       "thumb": "菠萝包の光盘行动不闪.bds_py_26_light_thumb.png",
       "full": "菠萝包の光盘行动不闪.bds_py_26_light_thumb.png",
       "file_id": "ca8a5dbcee9a1d6fd6de2c4e64307e42"
+    },
+    {
+      "name": "菠萝包の光盘行动",
+      "file": "菠萝包の光盘行动_iOS27不闪.bdi",
+      "thumb": "菠萝包の光盘行动_iOS27不闪.bdi_py_26_light_thumb.png",
+      "full": "菠萝包の光盘行动_iOS27不闪.bdi_py_26_light_thumb.png",
+      "file_id": "a16b2f6aa9c3bd3446db7d5af3a97213"
     }
   ]
 }
