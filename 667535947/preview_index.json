@@ -1,7 +1,7 @@
 {
   "qq_number": "3958509353",
   "group_number": "667535947",
-  "updated_at": "2026-12-05T12:00:44+00:00",
+  "updated_at": "2026-12-08T15:10:54+00:00",
   "skins": [
     {
       "name": "菠萝包の鼻嘎郊游日",
@@ -226,6 +226,13 @@
       "file": "菠萝包の幸福瞬间.bds",
       "thumb": "菠萝包の幸福瞬间.bds_py_26_light_thumb.png",
       "full": "菠萝包の幸福瞬间.bds_py_26_light_thumb.png"
+    },
+    {
+      "name": "菠萝包の馋鼠了",
+      "file": "菠萝包の馋鼠了.bdi",
+      "thumb": "菠萝包の馋鼠了.bdi_py_26_light_thumb.png",
+      "full": "菠萝包の馋鼠了.bdi_py_26_light_thumb.png",
+      "file_id": "d13edbdd91ff5e56b53ffdb3d4310191"
     }
   ]
 }
