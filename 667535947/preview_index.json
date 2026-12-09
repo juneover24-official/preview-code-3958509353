@@ -1,7 +1,7 @@
 {
   "qq_number": "3958509353",
   "group_number": "667535947",
-  "updated_at": "2026-12-09T11:57:22+00:00",
+  "updated_at": "2026-12-09T11:59:15+00:00",
   "skins": [
     {
       "name": "菠萝包の鼻嘎郊游日",
@@ -254,6 +254,13 @@
       "thumb": "菠萝包の黄头发女孩.bds_py_26_light_thumb.png",
       "full": "菠萝包の黄头发女孩.bds_py_26_light_thumb.png",
       "file_id": "c8b7767a28ddd92b355771d544f50c0b"
+    },
+    {
+      "name": "菠萝包の黄头发女孩",
+      "file": "菠萝包の黄头发女孩_iOS27.bdi",
+      "thumb": "菠萝包の黄头发女孩_iOS27.bdi_py_26_light_thumb.png",
+      "full": "菠萝包の黄头发女孩_iOS27.bdi_py_26_light_thumb.png",
+      "file_id": "dd2a9ec0f265467bd9975d536fc42666"
     }
   ]
 }
