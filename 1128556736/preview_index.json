@@ -1,7 +1,7 @@
 {
   "qq_number": "3958509353",
   "group_number": "1128556736",
-  "updated_at": "2026-12-09T05:52:32+00:00",
+  "updated_at": "2026-12-10T06:07:18+00:00",
   "skins": [
     {
       "name": "菠萝包の小食萌记",
@@ -232,6 +232,13 @@
       "thumb": "菠萝包の圣诞鼹.bdi_py_26_light_thumb.png",
       "full": "菠萝包の圣诞鼹.bdi_py_26_light_thumb.png",
       "file_id": "31f07efb0b9cddf706c4ba3eb28d499c"
+    },
+    {
+      "name": "菠萝包の水彩小熊",
+      "file": "菠萝包の水彩小熊光波.bdi",
+      "thumb": "菠萝包の水彩小熊光波.bdi_py_26_light_thumb.png",
+      "full": "菠萝包の水彩小熊光波.bdi_py_26_light_thumb.png",
+      "file_id": "e0118ab0fad90791f5f791cccbd1a338"
     }
   ]
 }
