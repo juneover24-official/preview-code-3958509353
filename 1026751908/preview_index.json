@@ -1,7 +1,7 @@
 {
   "qq_number": "3958509353",
   "group_number": "1026751908",
-  "updated_at": "2026-12-10T10:03:24+00:00",
+  "updated_at": "2026-12-10T10:05:01+00:00",
   "skins": [
     {
       "name": "菠萝包の熊的圣诞",
@@ -16,6 +16,13 @@
       "thumb": "菠萝包の熊的圣诞.bdi_py_26_light_thumb.png",
       "full": "菠萝包の熊的圣诞.bdi_py_26_light_thumb.png",
       "file_id": "37188d1a9c14c5581c81b19642f073e6"
+    },
+    {
+      "name": "菠萝包の熊的圣诞",
+      "file": "菠萝包の熊的圣诞.bds",
+      "thumb": "菠萝包の熊的圣诞.bds_py_26_light_thumb.png",
+      "full": "菠萝包の熊的圣诞.bds_py_26_light_thumb.png",
+      "file_id": "dcd56ed0e5f2e60c3d489b02a8027be7"
     }
   ]
 }
