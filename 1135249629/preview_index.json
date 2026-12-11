@@ -1,7 +1,7 @@
 {
   "qq_number": "3958509353",
   "group_number": "1135249629",
-  "updated_at": "2026-12-06T07:08:55+00:00",
+  "updated_at": "2026-12-11T07:31:33+00:00",
   "skins": [
     {
       "name": "菠萝包の光盘行动",
@@ -62,6 +62,13 @@
       "thumb": "菠萝包の小厨房.bdi_py_26_light_thumb.png",
       "full": "菠萝包の小厨房.bdi_py_26_light_thumb.png",
       "file_id": "e9185e368d3b1bc920585aa4a99d9bfe"
+    },
+    {
+      "name": "菠萝包の狗狗厨房",
+      "file": "菠萝包の狗狗厨房.bds",
+      "thumb": "菠萝包の狗狗厨房.bds_py_26_light_thumb.png",
+      "full": "菠萝包の狗狗厨房.bds_py_26_light_thumb.png",
+      "file_id": "cdbb425502dbb0c0270142060674eede"
     }
   ]
 }
