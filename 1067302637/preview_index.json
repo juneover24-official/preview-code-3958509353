@@ -1,7 +1,7 @@
 {
   "qq_number": "3958509353",
   "group_number": "1067302637",
-  "updated_at": "2026-12-11T15:44:06+00:00",
+  "updated_at": "2026-12-11T15:50:40+00:00",
   "skins": [
     {
       "name": "菠萝包の小熊宅家记",
@@ -574,6 +574,13 @@
       "thumb": "菠萝包の小鸡小鸡_iOS27.bdi_py_26_light_thumb.png",
       "full": "菠萝包の小鸡小鸡_iOS27.bdi_py_26_light_thumb.png",
       "file_id": "3426d74a54a7c5ca771af10423d0b930"
+    },
+    {
+      "name": "菠萝包の小鸡小鸡",
+      "file": "菠萝包の小鸡小鸡.bdi",
+      "thumb": "菠萝包の小鸡小鸡.bdi_py_26_light_thumb.png",
+      "full": "菠萝包の小鸡小鸡.bdi_py_26_light_thumb.png",
+      "file_id": "1035a2bcff7925fc7aed51b120eec0de"
     }
   ]
 }
