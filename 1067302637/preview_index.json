@@ -1,7 +1,7 @@
 {
   "qq_number": "3958509353",
   "group_number": "1067302637",
-  "updated_at": "2026-12-14T15:46:55+00:00",
+  "updated_at": "2026-12-14T15:50:52+00:00",
   "skins": [
     {
       "name": "菠萝包の小熊宅家记",
@@ -591,17 +591,17 @@
     },
     {
       "name": "菠萝包の小熊幸福",
-      "file": "菠萝包の小熊幸福_iOS27.bdi",
-      "thumb": "菠萝包の小熊幸福_iOS27.bdi_py_26_light_thumb.png",
-      "full": "菠萝包の小熊幸福_iOS27.bdi_py_26_light_thumb.png",
-      "file_id": "fc143b910c0ce1380d99147650b2cb76"
-    },
-    {
-      "name": "菠萝包の小熊幸福",
       "file": "菠萝包の小熊幸福.bdi",
       "thumb": "菠萝包の小熊幸福.bdi_py_26_light_thumb.png",
       "full": "菠萝包の小熊幸福.bdi_py_26_light_thumb.png",
       "file_id": "801114f4a14dd77f69d50f05cb671e90"
+    },
+    {
+      "name": "菠萝包の小熊幸福",
+      "file": "菠萝包の小熊幸福_iOS27.bdi",
+      "thumb": "菠萝包の小熊幸福_iOS27.bdi_py_26_light_thumb.png",
+      "full": "菠萝包の小熊幸福_iOS27.bdi_py_26_light_thumb.png",
+      "file_id": "fc143b910c0ce1380d99147650b2cb76"
     }
   ]
 }
