@@ -1,7 +1,7 @@
 {
   "qq_number": "3958509353",
   "group_number": "1138170120",
-  "updated_at": "2026-12-17T13:46:29+00:00",
+  "updated_at": "2026-12-17T15:23:14+00:00",
   "skins": [
     {
       "name": "菠萝包の得意洋洋",
@@ -16,6 +16,13 @@
       "thumb": "菠萝包の得意洋洋.bds_py_26_light_thumb.png",
       "full": "菠萝包の得意洋洋.bds_py_26_light_thumb.png",
       "file_id": "eb13f76088b5f96fa995ddc465a48326"
+    },
+    {
+      "name": "菠萝包の得意洋洋",
+      "file": "菠萝包の得意洋洋.bdi",
+      "thumb": "菠萝包の得意洋洋.bdi_py_26_light_thumb.png",
+      "full": "菠萝包の得意洋洋.bdi_py_26_light_thumb.png",
+      "file_id": "bd1e94c04503e63fad70bf0c9a5da800"
     }
   ]
 }
