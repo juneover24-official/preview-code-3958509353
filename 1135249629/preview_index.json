@@ -1,7 +1,7 @@
 {
   "qq_number": "3958509353",
   "group_number": "1135249629",
-  "updated_at": "2026-12-18T06:21:52+00:00",
+  "updated_at": "2026-12-18T06:22:29+00:00",
   "skins": [
     {
       "name": "菠萝包の光盘行动",
@@ -86,17 +86,17 @@
     },
     {
       "name": "菠萝包の金钩白",
-      "file": "菠萝包の金钩白.bds",
-      "thumb": "菠萝包の金钩白.bds_py_26_light_thumb.png",
-      "full": "菠萝包の金钩白.bds_py_26_light_thumb.png",
-      "file_id": "36cbd439a72508513ef0e07c296b3131"
-    },
-    {
-      "name": "菠萝包の金钩白",
       "file": "菠萝包の金钩白.bdi",
       "thumb": "菠萝包の金钩白.bdi_py_26_light_thumb.png",
       "full": "菠萝包の金钩白.bdi_py_26_light_thumb.png",
       "file_id": "20d72a4c7437b8c72487fc3b6bd406f3"
+    },
+    {
+      "name": "菠萝包の金钩白",
+      "file": "菠萝包の金钩白.bds",
+      "thumb": "菠萝包の金钩白.bds_py_26_light_thumb.png",
+      "full": "菠萝包の金钩白.bds_py_26_light_thumb.png",
+      "file_id": "36cbd439a72508513ef0e07c296b3131"
     }
   ]
 }
