@@ -1,7 +1,7 @@
 {
   "qq_number": "3958509353",
   "group_number": "1128556736",
-  "updated_at": "2026-12-20T12:18:22+00:00",
+  "updated_at": "2026-12-20T12:19:50+00:00",
   "skins": [
     {
       "name": "菠萝包の小食萌记",
@@ -242,13 +242,6 @@
     },
     {
       "name": "菠萝包の美食集邮",
-      "file": "菠萝包の美食集邮闷.bds",
-      "thumb": "菠萝包の美食集邮闷.bds_py_26_light_thumb.png",
-      "full": "菠萝包の美食集邮闷.bds_py_26_light_thumb.png",
-      "file_id": "2ec10c32cd444eb9bedb9193ca49bcd5"
-    },
-    {
-      "name": "菠萝包の美食集邮",
       "file": "菠萝包の美食集邮闷_iOS27.bdi",
       "thumb": "菠萝包の美食集邮闷_iOS27.bdi_py_26_light_thumb.png",
       "full": "菠萝包の美食集邮闷_iOS27.bdi_py_26_light_thumb.png",
@@ -267,6 +260,13 @@
       "thumb": "菠萝包の美食集邮脆.bds_py_26_light_thumb.png",
       "full": "菠萝包の美食集邮脆.bds_py_26_light_thumb.png",
       "file_id": "9064fe8039ded90ebeaaac3d95ca15e3"
+    },
+    {
+      "name": "菠萝包の美食集邮",
+      "file": "菠萝包の美食集邮闷.bds",
+      "thumb": "菠萝包の美食集邮闷.bds_py_26_light_thumb.png",
+      "full": "菠萝包の美食集邮闷.bds_py_26_light_thumb.png",
+      "file_id": "2ec10c32cd444eb9bedb9193ca49bcd5"
     }
   ]
 }
