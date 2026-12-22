@@ -1,7 +1,7 @@
 {
   "qq_number": "3958509353",
   "group_number": "1121584489",
-  "updated_at": "2026-11-21T14:02:15+00:00",
+  "updated_at": "2026-12-22T00:51:15+00:00",
   "skins": [
     {
       "name": "菠萝包の草莓甜甜",
@@ -76,6 +76,13 @@
       "thumb": "菠萝包の住在胡子上.bds_py_26_light_thumb.png",
       "full": "菠萝包の住在胡子上.bds_py_26_light_thumb.png",
       "file_id": "51ed25d35b430884376cb6d88b750e20"
+    },
+    {
+      "name": "菠萝包の樱花小兔",
+      "file": "菠萝包の樱花小兔.bdi",
+      "thumb": "菠萝包の樱花小兔.bdi_py_26_light_thumb.png",
+      "full": "菠萝包の樱花小兔.bdi_py_26_light_thumb.png",
+      "file_id": "d00b12cf9d284a608904f7fe2b7ac362"
     }
   ]
 }
