@@ -1,7 +1,7 @@
 {
   "qq_number": "3958509353",
   "group_number": "1067302637",
-  "updated_at": "2026-12-22T13:30:48+00:00",
+  "updated_at": "2026-12-26T04:52:34+00:00",
   "skins": [
     {
       "name": "菠萝包の小熊宅家记",
@@ -641,6 +641,12 @@
       "thumb": "菠萝包の樱花游乐园_iOS27.bdi_py_26_light_thumb.png",
       "full": "菠萝包の樱花游乐园_iOS27.bdi_py_26_light_thumb.png",
       "file_id": "406e8f90bf80c5abed16b8df87c8eb52"
+    },
+    {
+      "name": "菠萝包の小松冬日",
+      "file": "菠萝包の小松冬日.bdi",
+      "thumb": "菠萝包の小松冬日.bdi_py_26_light_thumb.png",
+      "full": "菠萝包の小松冬日.bdi_py_26_light_thumb.png"
     }
   ]
 }
