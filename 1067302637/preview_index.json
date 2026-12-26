@@ -1,7 +1,7 @@
 {
   "qq_number": "3958509353",
   "group_number": "1067302637",
-  "updated_at": "2026-12-26T04:54:09+00:00",
+  "updated_at": "2026-12-26T04:54:22+00:00",
   "skins": [
     {
       "name": "菠萝包の小熊宅家记",
@@ -650,16 +650,17 @@
     },
     {
       "name": "菠萝包の小松冬日",
-      "file": "菠萝包の小松冬日_iOS27.bdi",
-      "thumb": "菠萝包の小松冬日_iOS27.bdi_py_26_light_thumb.png",
-      "full": "菠萝包の小松冬日_iOS27.bdi_py_26_light_thumb.png"
-    },
-    {
-      "name": "菠萝包の小松冬日",
       "file": "菠萝包の小松冬日.bds",
       "thumb": "菠萝包の小松冬日.bds_py_26_light_thumb.png",
       "full": "菠萝包の小松冬日.bds_py_26_light_thumb.png",
       "file_id": "dbd50cad081b6cee6cf8b2ed63078ded"
+    },
+    {
+      "name": "菠萝包の小松冬日",
+      "file": "菠萝包の小松冬日_iOS27.bdi",
+      "thumb": "菠萝包の小松冬日_iOS27.bdi_py_26_light_thumb.png",
+      "full": "菠萝包の小松冬日_iOS27.bdi_py_26_light_thumb.png",
+      "file_id": "47187ed492050976fe2090c35274b737"
     }
   ]
 }
