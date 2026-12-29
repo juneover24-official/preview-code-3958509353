@@ -1,7 +1,7 @@
 {
   "qq_number": "3958509353",
   "group_number": "1026751908",
-  "updated_at": "2026-12-29T04:13:59+00:00",
+  "updated_at": "2026-12-29T04:15:29+00:00",
   "skins": [
     {
       "name": "菠萝包の熊的圣诞",
@@ -89,13 +89,6 @@
     },
     {
       "name": "菠萝包の睡个好觉",
-      "file": "菠萝包の睡个好觉.bds",
-      "thumb": "菠萝包の睡个好觉.bds_py_26_light_thumb.png",
-      "full": "菠萝包の睡个好觉.bds_py_26_light_thumb.png",
-      "file_id": "f359aaea57b97af9380e6d90e9e052b2"
-    },
-    {
-      "name": "菠萝包の睡个好觉",
       "file": "菠萝包の睡个好觉_iOS27.bdi",
       "thumb": "菠萝包の睡个好觉_iOS27.bdi_py_26_light_thumb.png",
       "full": "菠萝包の睡个好觉_iOS27.bdi_py_26_light_thumb.png",
@@ -107,6 +100,13 @@
       "thumb": "菠萝包の睡个好觉.bdi_py_26_light_thumb.png",
       "full": "菠萝包の睡个好觉.bdi_py_26_light_thumb.png",
       "file_id": "eee0ef0ecca93cbaef7225a9ad9eedcb"
+    },
+    {
+      "name": "菠萝包の睡个好觉",
+      "file": "菠萝包の睡个好觉.bds",
+      "thumb": "菠萝包の睡个好觉.bds_py_26_light_thumb.png",
+      "full": "菠萝包の睡个好觉.bds_py_26_light_thumb.png",
+      "file_id": "f359aaea57b97af9380e6d90e9e052b2"
     }
   ]
 }
