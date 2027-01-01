@@ -1,7 +1,7 @@
 {
   "qq_number": "3958509353",
   "group_number": "1138170120",
-  "updated_at": "2027-01-01T06:18:40+00:00",
+  "updated_at": "2027-01-01T06:25:27+00:00",
   "skins": [
     {
       "name": "菠萝包の咩咩晚安",
@@ -9,6 +9,13 @@
       "thumb": "菠萝包の咩咩晚安.bds_py_26_light_thumb.png",
       "full": "菠萝包の咩咩晚安.bds_py_26_light_thumb.png",
       "file_id": "98ce3c39f1d6a05cc4b65385e884565f"
+    },
+    {
+      "name": "菠萝包の咩咩晚安",
+      "file": "菠萝包の咩咩晚安_iOS27.bdi",
+      "thumb": "菠萝包の咩咩晚安_iOS27.bdi_py_26_light_thumb.png",
+      "full": "菠萝包の咩咩晚安_iOS27.bdi_py_26_light_thumb.png",
+      "file_id": "569585afad6379c2b87f4b1790b416c6"
     }
   ]
 }
