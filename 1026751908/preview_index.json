@@ -1,7 +1,7 @@
 {
   "qq_number": "3958509353",
   "group_number": "1026751908",
-  "updated_at": "2027-01-01T11:14:58+00:00",
+  "updated_at": "2027-01-01T11:17:41+00:00",
   "skins": [
     {
       "name": "菠萝包の暖冬趣事",
@@ -93,6 +93,13 @@
       "thumb": "菠萝包の苹果派对.bds_py_26_light_thumb.png",
       "full": "菠萝包の苹果派对.bds_py_26_light_thumb.png",
       "file_id": "6f13acb1cc15befbc3250e9dde1a04af"
+    },
+    {
+      "name": "菠萝包の苹果派对",
+      "file": "菠萝包の苹果派对_iOS27.bdi",
+      "thumb": "菠萝包の苹果派对_iOS27.bdi_py_26_light_thumb.png",
+      "full": "菠萝包の苹果派对_iOS27.bdi_py_26_light_thumb.png",
+      "file_id": "8d5788dca9b66ed5f2f366d78c45b0e6"
     }
   ]
 }
