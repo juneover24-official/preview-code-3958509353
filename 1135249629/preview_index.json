@@ -1,7 +1,7 @@
 {
   "qq_number": "3958509353",
   "group_number": "1135249629",
-  "updated_at": "2027-01-01T14:55:32+00:00",
+  "updated_at": "2027-01-01T15:47:15+00:00",
   "skins": [
     {
       "name": "菠萝包の光盘行动",
@@ -157,6 +157,13 @@
       "thumb": "菠萝包の冬日氤氲_iOS27.bdi_py_26_light_thumb.png",
       "full": "菠萝包の冬日氤氲_iOS27.bdi_py_26_light_thumb.png",
       "file_id": "4cd64932b1c46e5e756e9ae1f0eeabcf"
+    },
+    {
+      "name": "菠萝包の冬日氤氲",
+      "file": "菠萝包の冬日氤氲.bdi",
+      "thumb": "菠萝包の冬日氤氲.bdi_py_26_light_thumb.png",
+      "full": "菠萝包の冬日氤氲.bdi_py_26_light_thumb.png",
+      "file_id": "43ed62626dcd085a6aded75f997b7a64"
     }
   ]
 }
