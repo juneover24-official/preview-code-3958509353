@@ -1,7 +1,7 @@
 {
   "qq_number": "3958509353",
   "group_number": "1128556736",
-  "updated_at": "2027-01-02T12:27:35+00:00",
+  "updated_at": "2027-01-02T12:28:09+00:00",
   "skins": [
     {
       "name": "菠萝包の小食萌记",
@@ -340,17 +340,17 @@
     },
     {
       "name": "菠萝包の玉桂狗甜品",
-      "file": "菠萝包の玉桂狗甜品动_iOS27.bdi",
-      "thumb": "菠萝包の玉桂狗甜品动_iOS27.bdi_py_26_light_thumb.png",
-      "full": "菠萝包の玉桂狗甜品动_iOS27.bdi_py_26_light_thumb.png",
-      "file_id": "3f84dd9a8e890e98bef4a31391d43e3c"
-    },
-    {
-      "name": "菠萝包の玉桂狗甜品",
       "file": "菠萝包の玉桂狗甜品不动.bdi",
       "thumb": "菠萝包の玉桂狗甜品不动.bdi_py_26_light_thumb.png",
       "full": "菠萝包の玉桂狗甜品不动.bdi_py_26_light_thumb.png",
       "file_id": "98ed94fbd0e5da0ff1aa2e3cb47059cb"
+    },
+    {
+      "name": "菠萝包の玉桂狗甜品",
+      "file": "菠萝包の玉桂狗甜品动_iOS27.bdi",
+      "thumb": "菠萝包の玉桂狗甜品动_iOS27.bdi_py_26_light_thumb.png",
+      "full": "菠萝包の玉桂狗甜品动_iOS27.bdi_py_26_light_thumb.png",
+      "file_id": "3f84dd9a8e890e98bef4a31391d43e3c"
     }
   ]
 }
