@@ -1,7 +1,7 @@
 {
   "qq_number": "3958509353",
   "group_number": "1128556736",
-  "updated_at": "2027-01-02T12:28:52+00:00",
+  "updated_at": "2027-01-02T12:29:27+00:00",
   "skins": [
     {
       "name": "菠萝包の小食萌记",
@@ -319,13 +319,6 @@
     },
     {
       "name": "菠萝包の玉桂狗甜品",
-      "file": "菠萝包の玉桂狗甜品不动.bds",
-      "thumb": "菠萝包の玉桂狗甜品不动.bds_py_26_light_thumb.png",
-      "full": "菠萝包の玉桂狗甜品不动.bds_py_26_light_thumb.png",
-      "file_id": "a489e01f7d2ef39b74818b92f962b6a4"
-    },
-    {
-      "name": "菠萝包の玉桂狗甜品",
       "file": "菠萝包の玉桂狗甜品不动.bdi",
       "thumb": "菠萝包の玉桂狗甜品不动.bdi_py_26_light_thumb.png",
       "full": "菠萝包の玉桂狗甜品不动.bdi_py_26_light_thumb.png",
@@ -351,6 +344,13 @@
       "thumb": "菠萝包の玉桂狗甜品不动_iOS27.bdi_py_26_light_thumb.png",
       "full": "菠萝包の玉桂狗甜品不动_iOS27.bdi_py_26_light_thumb.png",
       "file_id": "75e687772454c1bc38c6dcd1511a76e3"
+    },
+    {
+      "name": "菠萝包の玉桂狗甜品",
+      "file": "菠萝包の玉桂狗甜品不动.bds",
+      "thumb": "菠萝包の玉桂狗甜品不动.bds_py_26_light_thumb.png",
+      "full": "菠萝包の玉桂狗甜品不动.bds_py_26_light_thumb.png",
+      "file_id": "a489e01f7d2ef39b74818b92f962b6a4"
     }
   ]
 }
